@@ -1,0 +1,8 @@
+{
+  "name": "phytozome-go-jalviewjs",
+  "version": "0.1.0",
+  "private": false,
+  "scripts": {
+    "test": "node jalviewjs/phgo-bridge.test.mjs && node jalviewjs/swingjs/j2s/jalview/analysis/Finder.test.mjs && node jalviewjs/swingjs/j2s/jalview/gui/Finder.test.mjs"
+  }
+}
